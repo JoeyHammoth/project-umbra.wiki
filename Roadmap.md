@@ -27,3 +27,7 @@ written. This roadmap derives from §1–§5 and will be revised when the spec i
 completed — notably the exact contents of the asset and hosting sections.
 
 Full detail: `docs/ROADMAP.md` and the [project board](https://github.com/users/JoeyHammoth/projects).
+
+> **Status update (18 November 2026).** The design specification is complete: v0.2 writes §6–§14, so every section in its contents list now has a body — offline tooling and the Python oracle, front-end design, assets and scenarios, build and hosting, testing and calibration, the roadmap, the risk register, repository conventions and the appendices. Read it at [`source/UMBRA_DESIGN_SPEC.md`](https://github.com/JoeyHammoth/project-umbra/blob/main/source/UMBRA_DESIGN_SPEC.md).
+>
+> Milestone **M0 (Foundation)** is finished: the ten-crate workspace, the CI gates, the documentation and the project board all exist, and CI is green on `main`.
