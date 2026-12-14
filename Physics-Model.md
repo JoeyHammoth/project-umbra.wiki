@@ -8,7 +8,12 @@ The chain that turns a density field into a count:
 ```
 
 A cavity lowers `X`, lowers `E_min`, raises `Φ`, raises the counts. That sign chain
-is the whole experiment.
+is the whole experiment, and it is why the app can show a picture at all.
+
+**Canonical document:**
+[`docs/PHYSICS.md`](https://github.com/JoeyHammoth/project-umbra/blob/main/docs/PHYSICS.md)
+— constants, tables, derivatives, and the approximations with their measured
+cost. This page is the summary.
 
 ## Constants (standard rock)
 
@@ -40,10 +45,13 @@ No finite differences anywhere: every gradient-based solver runs on these.
 
 ## Documented approximations
 
-1. 2-D slice mode treats rays as in-plane (prism); out-of-plane integration omitted.
-2. Point or small detectors; area enters through `K_i`, optional 4–9 jittered sub-rays.
-3. CSDA without range straggling at L0/L1; stochastic losses only in the event MC.
-4. Homogeneous stone with optional layers; real inhomogeneity is a nuisance parameter.
-5. Schematic geometry for historical monuments — never a prediction about a real structure.
-
-Full detail, with references: `docs/PHYSICS.md` in the repository.
+1. 2-D slice mode treats rays as in-plane (a prism); out-of-plane integration is
+   omitted.
+2. Point or small detectors; area enters through `K_i`, with optional jittered
+   sub-rays.
+3. CSDA without range straggling at L0/L1; stochastic losses only in the event
+   Monte Carlo.
+4. Homogeneous stone with optional layers; real inhomogeneity is a nuisance
+   parameter.
+5. Schematic geometry for historical monuments — never a prediction about a real
+   structure.

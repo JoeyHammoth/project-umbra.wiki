@@ -1,8 +1,10 @@
 # Decision Log
 
-Architecture decision records live in `docs/adr/` in the repository. Each one names
-the rejected alternatives and the cost of the choice, so the reasoning can be
-argued with rather than guessed at.
+Architecture decision records live in
+[`docs/adr/`](https://github.com/JoeyHammoth/project-umbra/tree/main/docs/adr). Each
+names the rejected alternatives and the cost of the choice, so the reasoning can
+be argued with rather than guessed at. This page summarises them; the files are
+the record.
 
 ## 0001 — Static client-side app with a Rust/WASM compute core
 
@@ -29,7 +31,8 @@ implemented in-crate and vector-tested, and bridging needs memory per ray cell.
 
 ## Open questions
 
-- Spec §6–§14 are unwritten; the asset format, hosting split and testing strategy
-  will need decisions once that text exists.
 - Whether the "Turbo" `wasm-bindgen-rayon` build is worth its cross-origin
   isolation requirement, or whether task-parallelism stays sufficient.
+- What a calibrated mobile frame budget should be: the device criterion for the
+  3-D track view is still open on real phones, because the harness measures a
+  software rasteriser.
